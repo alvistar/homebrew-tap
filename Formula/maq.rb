@@ -1,11 +1,11 @@
 class Maq < Formula
   desc "Memory-aware queue for long commands on one Mac"
   homepage "https://github.com/alvistar/maq"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/alvistar/maq/releases/download/v0.1.0/maq-aarch64-apple-darwin.tar.xz"
-      sha256 "ee453758472b3d288116408b933543a712824a706020a2f3925a186b87db4d71"
+      url "https://github.com/alvistar/maq/releases/download/v0.2.0/maq-aarch64-apple-darwin.tar.xz"
+      sha256 "c2f3a82bff7666cf8235920c2e51a27aa180e6b7610fdceb5c3639c61c3a6381"
     end
   end
   license "MIT"
